@@ -1,45 +1,18 @@
-<h1 align="center">Hi 👋, I'm Jeongmoo</h1>
-<h3 align="center">Passionate about solving real-world ML problems with code</h3>
-<h4 align="center">Topics: Autonomous Systems • Perception • SLAM</h4>
-<h3 align="center">C++ & Python Developer | Computer Vision & Robotics</h3>
+# Jeongmoo (Jung) Yoo
 
+I’m a computer science master’s student at the University of Maryland, College Park, advised by [Ruoshi Liu](https://ruoshiliu.github.io/). I study how robots learn to manipulate objects and how they adapt when their physical capabilities change.
 
+[Website](https://jeongmy.com/) · [CV](https://jeongmy.com/assets/pdf/Jeongmoo_Yoo_RESUME.pdf) · [LinkedIn](https://www.linkedin.com/in/jung-yoo-cse/) · [Email](mailto:jeongmy@umd.edu)
 
-<p align="center">
-  Email: <a href="mailto:jeongmy@uci.edu"><strong>jeongmy@uci.edu</strong></a> | 
-    LinkedIn: <a href="https://linkedin.com/in/jung-yoo-cse" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://linkedin.com/in/jung-yoo-cse" height="30" width="40" /></a>
-</p>
+## Robot learning
 
-## 🚀 Portfolio
-| Project | Description | Link |
-|---------|-------------|------|
-| **Learning Based Visual-Inertial-Odometry (VIO)** | Comparative analysis of modern SLAM approaches with comprehensive performance evaluation | [View Project](https://github.com/jungyoo311/Visual-Inertial-Odometry) |
-| **Stereo Vision Depth Estimation** | Depth map generation from KITTI stereo images using StereoSGBM and ROS2 | [View Project](https://github.com/jungyoo311/hands_on_kitti/tree/develop) |
-| **Inverse Perspective Mapping (IPM) system** | Bird's-eye view transformation from road camera feeds using computer vision and geometric transformations. | [View Project](https://github.com/jungyoo311/Inverse_Perspective_Mapping) |
-| **Collision & Lane Departure Warning System** | Computer vision-based collision warning and lane departure system | [View Project](https://github.com/jungyoo311/truck_safety) | 
+- [Dex-Rehab](https://github.com/jungyoo311/dex-rehab) — Can a neighboring finger help a robotic hand hold an object when two joints lose motor drive? I explore this question with finger couplers and MuJoCo simulations of the Wuji Hand 2.
+- **SGLang** — I reduced Pi0.5 inference latency by 16% on an RTX A6000 with [INT8 quantization](https://github.com/sgl-project/sglang/pull/53481) and built a [closed-loop LIBERO benchmark](https://github.com/sgl-project/sglang/pull/54802) to measure task success.
+- [Imitation learning](https://jeongmy.com/projects.html#imitation-learning) — I trained a Diffusion Policy on handheld and teleoperated demonstrations. The Franka Panda placed a cup successfully in 37 of 40 trials.
 
+## Computer vision
 
-<h3 align="left">Languages:</h3>
-<p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/></a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-</p>
-
-<h3 align="left">AI / ML:</h3>
-<p align="left">
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/></a>
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/></a>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/></a>
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/></a>
-</p>
-
-<h3 align="left">Skills / Tools:</h3>
-<p align="left">
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>
-</p>
-
+- [Visual-inertial odometry](https://github.com/jungyoo311/Visual-Inertial-Odometry) — Built a ROS 2 pipeline around VINS-Fusion with learned feature selection and adaptive non-maximum suppression.
+- [Truck safety](https://github.com/jungyoo311/truck_safety) — Developed forward collision warnings and lane boundary detection for commercial vehicles. The system ran at 30 FPS on test videos.
+- [Stereo depth estimation](https://github.com/jungyoo311/hands_on_kitti) — Generated depth maps from synchronized KITTI stereo images using OpenCV’s StereoSGBM and ROS 2.
+- [Inverse perspective mapping](https://github.com/jungyoo311/Inverse_Perspective_Mapping) — Converted road videos to a bird’s-eye view in real time with OpenCV.
